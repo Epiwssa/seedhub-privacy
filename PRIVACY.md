@@ -4,13 +4,25 @@
 
 Seed Hub is a community seed library app published by Epiwssa. This policy explains what data the app handles, who can see it, and how to delete it.
 
+## Community rules
+
+By creating a Seed Hub account you agree to these rules. They apply to everything you add: seed records, stories, photos, notes, meetings, swap requests and library applications.
+
+1. **Be honest about seed.** Give the real name, family and place it was grown, and use photos of the seed or plants you are describing.
+2. **Nothing offensive.** No hateful, abusive, sexual, violent or threatening words or photos.
+3. **No spam or selling.** No advertising, links to shops or made-up seed lots. Seed Hub is for sharing.
+4. **Respect people's details.** Members' names, phone numbers and growing places are shared to run the library. Don't use them for anything else or share them outside the library.
+5. **Only seed that is legal to share.** No declared invasive plants, plants grown for illegal drugs, or seed you are not allowed to give away.
+
+Anyone can tap **🚩 Report this seed** on a seed lot. The library's admins and the app's owners review reports. They can edit or delete content, remove members from a library, and owners can close accounts or libraries that break these rules.
+
 ## What the app collects
 
 | Data | Why | Who can see it |
 |---|---|---|
 | Email address and password | To sign you in | Stored by Supabase, our database host. Passwords are stored hashed, never in plain text. |
 | Your name, email and phone number (phone is optional) | So the admins and members of your seed libraries know who you are and can contact you | Members of the seed libraries you belong to. |
-| Seed you deposit: variety, family, story, photos, the place it was grown (name and map pin), sowing months, growing notes and the "deposited by" name | This is the library's catalogue | **Everyone**, including people who are not signed in. Use a village or area name and pin rather than your home address if you prefer. |
+| Seed you deposit: variety, family, story, photos, the place it was grown (name and map pin), sowing months, growing notes and the "deposited by" name | This is the library's catalogue | **Everyone**, including people who are not signed in. The map pin is saved only to about 1 km, so it never shows an exact house. Use a village or area name rather than your home address if you prefer. |
 | Seed you take out to grow: your name, how much, when, where you will grow it (place name and map pin), how the grow went and any seed you bring back | To track the library's seed and work out where seed grows best | Members of that library. Everyone else sees the grow result without your name, with the place rounded to about 1 km. |
 | Meetings: attendance and whether you say you're coming | To run the library's meetings | Members of that library. |
 | Stock checks and seed swap requests you record, with your name | To look after the library's seed and swap it with other libraries | Members and admins of the libraries involved. |
@@ -31,7 +43,6 @@ Seed Hub is a community seed library app published by Epiwssa. This policy expla
 
 - **Supabase** stores the database and photos.
 - **OpenStreetMap** provides the map pictures. When you view a map, your phone downloads map tiles from OpenStreetMap's servers, which see your IP address and the area you are looking at, as with any website.
-- The map display code is downloaded from **unpkg.com**.
 
 The app keeps a copy of the last download on your phone so it can open without signal.
 
