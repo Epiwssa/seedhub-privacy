@@ -14,6 +14,7 @@ Seed Hub is a community seed library app published by Epiwssa. This policy expla
 | Seed you take out to grow: your name, how much, when, where you will grow it (place name and map pin), how the grow went and any seed you bring back | To track the library's seed and work out where seed grows best | Members of that library. Everyone else sees the grow result without your name, with the place rounded to about 1 km. |
 | Meetings: attendance and whether you say you're coming | To run the library's meetings | Members of that library. |
 | Stock checks and seed swap requests you record, with your name | To look after the library's seed and swap it with other libraries | Members and admins of the libraries involved. |
+| Reports you make about a seed lot: the reason, any note you add and your name | So the library can remove offensive, spam or wrong seed records | That library's admins and the app's owners. Reports are deleted when the admins deal with them. |
 | Applications to start a seed library: name, code, area and map pin, description and contact details | To approve new libraries and let people find them | The app's owners while it is being considered. Once approved, the library's name, area, description and contact details are visible to everyone. |
 
 **Your location** is used only when you tap the button to use your current position, to fill in where seed is grown. It is read once, never tracked in the background, and only the point you save is sent.
@@ -42,7 +43,7 @@ All connections between the app and these services use encryption (HTTPS/TLS). D
 
 Your data is kept for as long as you have an account.
 
-**To delete your account in the app:** open **More → Delete my account** and confirm. This immediately and permanently deletes your account (email and password), your profile (name, email and phone), your library memberships and your meeting replies.
+**To delete your account in the app:** open **More → Delete my account** and confirm. This immediately and permanently deletes your account (email and password), your profile (name, email and phone), your library memberships and your meeting replies. Reports you made stay with the library's admins until they deal with them, without your account linked.
 
 Seed, seed-out, meeting and swap records are the library's history, so they stay, but they are no longer linked to your account. Names saved in those records, such as "deposited by", "taken by" or a meeting's attendance list, stay as they were. If you want them removed as well, email us (below) and we will remove your name from them.
 
